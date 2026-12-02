@@ -1,8 +1,52 @@
 {
-  "count": 2554,
-  "published": 2330,
-  "drafts": 224,
+  "count": 2558,
+  "published": 2333,
+  "drafts": 225,
   "reports": [
+    {
+      "title": "工厂有利润，为什么还要向投资者借钱？",
+      "path": "reports/安琪酵母/《看懂安琪酵母》/03-工厂有利润为什么还要向投资者借钱.md",
+      "bucket": "公司",
+      "group": "安琪酵母",
+      "series": "《看懂安琪酵母》",
+      "type": "深度系列",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "已经能把酵母卖到国外，为什么还要去当地盖厂？",
+      "path": "reports/安琪酵母/《看懂安琪酵母》/02-已经能出口为什么还要在当地盖厂.md",
+      "bucket": "公司",
+      "group": "安琪酵母",
+      "series": "《看懂安琪酵母》",
+      "type": "深度系列",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "面包厂为什么愿意再买安琪的酵母？",
+      "path": "reports/安琪酵母/《看懂安琪酵母》/01-面包厂为什么愿意再买安琪的酵母.md",
+      "bucket": "公司",
+      "group": "安琪酵母",
+      "series": "《看懂安琪酵母》",
+      "type": "深度系列",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "《看懂安琪酵母》：从面包厂的一张采购单说起",
+      "path": "reports/安琪酵母/《看懂安琪酵母》/00-系列说明.md",
+      "bucket": "公司",
+      "group": "安琪酵母",
+      "series": "《看懂安琪酵母》",
+      "type": "底稿",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
     {
       "title": "Claude Code、Codex 与 Gemini 之间，怎样把工作上下文带走？",
       "path": "reports/AI产业研究/跨AI产品的上下文迁移研究-20261202.md",
